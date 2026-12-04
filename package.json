@@ -1,0 +1,66 @@
+{
+  "name": "qy-font",
+  "productName": "QY Font",
+  "version": "1.7.0",
+  "description": "QY Font：个人本地字体管理器（基于 FontBox · 字匣 逆向还原整理）",
+  "main": "app/main.cjs",
+  "author": "QY Font Team（还原整理）",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=18",
+    "electron": "45.3.1"
+  },
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --enable-logging",
+    "gen:seed": "node tools/gen-seed.mjs",
+    "market:google": "node tools/build-market-catalog.cjs",
+    "market:lxgw": "node tools/build-lxgw-catalog.cjs",
+    "dist": "electron-builder --win portable",
+    "dist:dir": "electron-builder --dir",
+    "pack": "electron-builder --dir --win",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "dependencies": {
+    "fontkit": "3.0.0"
+  },
+  "devDependencies": {
+    "electron": "45.3.1",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.qyfont.app",
+    "productName": "QY Font",
+    "copyright": "Copyright © 2026 QY Font",
+    "asar": false,
+    "compression": "normal",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "app/**/*",
+      "package.json",
+      "distribution.json",
+      "!**/*.map",
+      "!tools/**",
+      "!seed/**",
+      "!docs/**",
+      "!release/**"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "QYFont-${version}-Windows-x64.${ext}"
+    },
+    "portable": {
+      "artifactName": "QYFont-${version}-Windows-x64.${ext}"
+    }
+  }
+}

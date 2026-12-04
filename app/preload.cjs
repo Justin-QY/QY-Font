@@ -1,0 +1,12 @@
+const {contextBridge,ipcRenderer,webUtils}=require('electron');
+const methods=['boot','outline','update','batch','createCollection','assignCollection','createCollectionForFonts','renameCollection','deleteCollection','importFonts','importFolder','importPaths','exportFonts','backup','restoreBackup','remove','restore','recycleFiles','reveal','openFont','dataFolder','systemFonts','attachment','settings','scan','marketList','marketInstall','marketRefresh','marketHomepage','dock','checkGlyphs','watchFolders','photoshopStatus','photoshopApply','illustratorStatus','illustratorApply','closeWindow','closeWindowState'];
+const api=Object.fromEntries(methods.map(name=>[name,async(...args)=>{const result=await ipcRenderer.invoke('fonts:'+name,...args);if(!result.ok)throw Error(result.error);return result.value;}]));
+api.onCloseRequested=callback=>{const listener=()=>callback();ipcRenderer.on('fonts:closeRequested',listener);return ()=>ipcRenderer.removeListener('fonts:closeRequested',listener);};
+api.pathForFile=file=>webUtils.getPathForFile(file);
+api.onProgress=callback=>{const listener=(_event,value)=>callback(value);ipcRenderer.on('fonts:progress',listener);return ()=>ipcRenderer.removeListener('fonts:progress',listener);};
+api.onDockState=callback=>{const listener=(_event,value)=>callback(value);ipcRenderer.on('fonts:dockState',listener);return ()=>ipcRenderer.removeListener('fonts:dockState',listener);};
+api.dockInteraction=active=>ipcRenderer.send('fonts:dockInteraction',active===true);
+api.onLibraryChanged=callback=>{const listener=(_event,value)=>callback(value);ipcRenderer.on('fonts:libraryChanged',listener);return ()=>ipcRenderer.removeListener('fonts:libraryChanged',listener);};
+api.onMarketProgress=callback=>{const listener=(_event,value)=>callback(value);ipcRenderer.on('fonts:marketProgress',listener);return ()=>ipcRenderer.removeListener('fonts:marketProgress',listener);};
+api.onMarketCatalogProgress=callback=>{const listener=(_event,value)=>callback(value);ipcRenderer.on('fonts:marketCatalogProgress',listener);return ()=>ipcRenderer.removeListener('fonts:marketCatalogProgress',listener);};
+contextBridge.exposeInMainWorld('fontDesk',api);
