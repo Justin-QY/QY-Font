@@ -1,0 +1,2380 @@
+[
+  {
+    "family": "Book Antiqua",
+    "aliases": "Book Antiqua / Book Antiqua Bold / Book Antiqua Bold Italic / Book Antiqua Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+      "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+      "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+      "C:\\WINDOWS\\Fonts\\BKANT.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Arial",
+    "aliases": "Arial / Arial Bold / Arial Bold Italic / Arial Italic / Arial Narrow / Arial Narrow Bold / Arial Narrow Bold Italic / Arial Narrow Italic / Arial Black",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\arial.ttf",
+      "C:\\WINDOWS\\Fonts\\arialbd.ttf",
+      "C:\\WINDOWS\\Fonts\\arialbi.ttf",
+      "C:\\WINDOWS\\Fonts\\ariali.ttf",
+      "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+      "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+      "C:\\WINDOWS\\Fonts\\ARIALNBI.TTF",
+      "C:\\WINDOWS\\Fonts\\ARIALNI.TTF",
+      "C:\\WINDOWS\\Fonts\\ariblk.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Bahnschrift",
+    "aliases": "Bahnschrift",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\bahnschrift.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Bodoni Bd BT",
+    "aliases": "Bodoni Bd BT / Bodoni Bd BT Bold Italic / Bodoni Bd BT Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Bodoni Bd BT Bold Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Bodoni Bd BT Bold.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Bodoni Bk BT",
+    "aliases": "Bodoni Bk BT / Bodoni Bk BT Book Italic / Bodoni Bk BT Book",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Bodoni Bk BT Book Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Bodoni Bk BT Book.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Bookman Old Style",
+    "aliases": "Bookman Old Style / Bookman Old Style Bold / Bookman Old Style Bold Italic / Bookman Old Style Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\BOOKOS.TTF",
+      "C:\\WINDOWS\\Fonts\\BOOKOSB.TTF",
+      "C:\\WINDOWS\\Fonts\\BOOKOSBI.TTF",
+      "C:\\WINDOWS\\Fonts\\BOOKOSI.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Bradley Hand ITC",
+    "aliases": "Bradley Hand ITC",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\BRADHITC.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Bookshelf Symbol 7",
+    "aliases": "Bookshelf Symbol 7",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\BSSYM7.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Calibri",
+    "aliases": "Calibri / Calibri Bold / Calibri Italic / Calibri Light / Calibri Light Italic / Calibri Bold Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\calibri.ttf",
+      "C:\\WINDOWS\\Fonts\\calibrib.ttf",
+      "C:\\WINDOWS\\Fonts\\calibrii.ttf",
+      "C:\\WINDOWS\\Fonts\\calibril.ttf",
+      "C:\\WINDOWS\\Fonts\\calibrili.ttf",
+      "C:\\WINDOWS\\Fonts\\calibriz.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Cambria",
+    "aliases": "Cambria / Cambria Bold / Cambria Italic / Cambria Bold Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\cambria.ttc",
+      "C:\\WINDOWS\\Fonts\\cambriab.ttf",
+      "C:\\WINDOWS\\Fonts\\cambriai.ttf",
+      "C:\\WINDOWS\\Fonts\\cambriaz.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Cambria Math",
+    "aliases": "Cambria Math",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\cambria.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Candara",
+    "aliases": "Candara / Candara Bold / Candara Italic / Candara Light / Candara Light Italic / Candara Bold Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Candara.ttf",
+      "C:\\WINDOWS\\Fonts\\Candarab.ttf",
+      "C:\\WINDOWS\\Fonts\\Candarai.ttf",
+      "C:\\WINDOWS\\Fonts\\Candaral.ttf",
+      "C:\\WINDOWS\\Fonts\\Candarali.ttf",
+      "C:\\WINDOWS\\Fonts\\Candaraz.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Century",
+    "aliases": "Century",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\CENTURY.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Century725 Cn BT",
+    "aliases": "Century725 Cn BT",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Century725 Cn BT.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Century751 BT",
+    "aliases": "Century751 BT / Century751 BT Italic / Century751 BT Roman",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Century751 BT Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Century751 BT Roman.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Century751 No2 BT",
+    "aliases": "Century751 No2 BT / Century751 No2 BT Bold Italic / Century751 No2 BT Bold / Century751 No2 BT Italic / Century751 No2 BT Roman",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Century751 No2 BT Bold Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Century751 No2 BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\Century751 No2 BT Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Century751 No2 BT Roman.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Century751 SeBd BT",
+    "aliases": "Century751 SeBd BT / Century751 SeBd BT Semi Bold Italic / Century751 SeBd BT Semi Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Century751 SeBd BT Semi Bold Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Century751 SeBd BT Semi Bold.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Clarendon Blk BT",
+    "aliases": "Clarendon Blk BT / Clarendon Blk BT Black",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Clarendon Blk BT Black.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Clarendon BT",
+    "aliases": "Clarendon BT / Clarendon BT Bold / Clarendon BT Roman",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Clarendon BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\Clarendon BT Roman.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Clarendon Lt BT",
+    "aliases": "Clarendon Lt BT / Clarendon Lt BT Light",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Clarendon Lt BT Light.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Comic Sans MS",
+    "aliases": "Comic Sans MS / Comic Sans MS Bold / Comic Sans MS Italic / Comic Sans MS Bold Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\comic.ttf",
+      "C:\\WINDOWS\\Fonts\\comicbd.ttf",
+      "C:\\WINDOWS\\Fonts\\comici.ttf",
+      "C:\\WINDOWS\\Fonts\\comicz.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Consolas",
+    "aliases": "Consolas / Consolas Bold / Consolas Italic / Consolas Bold Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\consola.ttf",
+      "C:\\WINDOWS\\Fonts\\consolab.ttf",
+      "C:\\WINDOWS\\Fonts\\consolai.ttf",
+      "C:\\WINDOWS\\Fonts\\consolaz.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Constantia",
+    "aliases": "Constantia / Constantia Bold / Constantia Italic / Constantia Bold Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\constan.ttf",
+      "C:\\WINDOWS\\Fonts\\constanb.ttf",
+      "C:\\WINDOWS\\Fonts\\constani.ttf",
+      "C:\\WINDOWS\\Fonts\\constanz.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Corbel",
+    "aliases": "Corbel / Corbel Bold / Corbel Italic / Corbel Light / Corbel Light Italic / Corbel Bold Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\corbel.ttf",
+      "C:\\WINDOWS\\Fonts\\corbelb.ttf",
+      "C:\\WINDOWS\\Fonts\\corbeli.ttf",
+      "C:\\WINDOWS\\Fonts\\corbell.ttf",
+      "C:\\WINDOWS\\Fonts\\corbelli.ttf",
+      "C:\\WINDOWS\\Fonts\\corbelz.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Courier New",
+    "aliases": "Courier New / Courier New Bold / Courier New Bold Italic / Courier New Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\cour.ttf",
+      "C:\\WINDOWS\\Fonts\\courbd.ttf",
+      "C:\\WINDOWS\\Fonts\\courbi.ttf",
+      "C:\\WINDOWS\\Fonts\\couri.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "等线",
+    "aliases": "DengXian / DengXian Regular / DengXian Bold / DengXian Light",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Deng.ttf",
+      "C:\\WINDOWS\\Fonts\\Dengb.ttf",
+      "C:\\WINDOWS\\Fonts\\Dengl.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "DeVinne Txt BT",
+    "aliases": "DeVinne Txt BT",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\DeVinne Txt BT.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "DFGothic-EB",
+    "aliases": "DFGothic-EB",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\DFGothic-EB.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "DFKaiSho-SB",
+    "aliases": "DFKaiSho-SB",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\DFKaiSho-SB.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "DFMincho-SU",
+    "aliases": "DFMincho-SU",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\DFMincho-SU.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "DFMincho-UB",
+    "aliases": "DFMincho-UB",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\DFMincho-UB.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "DFMincho-W5",
+    "aliases": "DFMincho-W5",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\DFMincho-W5.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "DFPOP1-W9",
+    "aliases": "DFPOP1-W9",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\DFPOP1-W9.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Dubai",
+    "aliases": "Dubai / Dubai Bold / Dubai Light / Dubai Medium / Dubai Regular",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\DUBAI-BOLD.TTF",
+      "C:\\WINDOWS\\Fonts\\DUBAI-LIGHT.TTF",
+      "C:\\WINDOWS\\Fonts\\DUBAI-MEDIUM.TTF",
+      "C:\\WINDOWS\\Fonts\\DUBAI-REGULAR.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Ebrima",
+    "aliases": "Ebrima / Ebrima Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\ebrima.ttf",
+      "C:\\WINDOWS\\Fonts\\ebrimabd.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Embassy BT",
+    "aliases": "Embassy BT",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Embassy BT.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "EngraversGothic BT",
+    "aliases": "EngraversGothic BT",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\EngraversGothic BT.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Exotc350 Bd BT",
+    "aliases": "Exotc350 Bd BT / Exotc350 Bd BT Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Exotc350 Bd BT Bold.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Exotc350 DmBd BT",
+    "aliases": "Exotc350 DmBd BT / Exotc350 DmBd BT Demi-Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Exotc350 DmBd BT Demi-Bold.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Franklin Gothic Medium",
+    "aliases": "Franklin Gothic Medium / Franklin Gothic Medium Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\framd.ttf",
+      "C:\\WINDOWS\\Fonts\\framdit.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Freehand521 BT",
+    "aliases": "Freehand521 BT",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Freehand521 BT.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Freestyle Script",
+    "aliases": "Freestyle Script",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\FREESCPT.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "French Script MT",
+    "aliases": "French Script MT",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\FRSCRIPT.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Futura Bk BT",
+    "aliases": "Futura Bk BT / Futura Bk BT Book Italic / Futura Bk BT Book",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Futura Bk BT Book Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Futura Bk BT Book.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Futura Md BT",
+    "aliases": "Futura Md BT / Futura Md BT Bold Italic / Futura Md BT Bold / Futura Md BT Medium Italic / Futura Md BT Medium",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Futura Md BT Bold Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Futura Md BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\Futura Md BT Medium Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Futura Md BT Medium.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "方正舒体",
+    "aliases": "FZShuTi",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\FZSTK.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "方正姚体",
+    "aliases": "FZYaoTi",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\FZYTK.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Gabriola",
+    "aliases": "Gabriola",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Gabriola.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Gadugi",
+    "aliases": "Gadugi / Gadugi Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\gadugi.ttf",
+      "C:\\WINDOWS\\Fonts\\gadugib.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Garamond",
+    "aliases": "Garamond / Garamond Bold / Garamond Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\GARA.TTF",
+      "C:\\WINDOWS\\Fonts\\GARABD.TTF",
+      "C:\\WINDOWS\\Fonts\\GARAIT.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Geometr212 BkCn BT",
+    "aliases": "Geometr212 BkCn BT / Geometr212 BkCn BT Book / Geometr212 BkCn BT Heavy",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Geometr212 BkCn BT Book.ttf",
+      "C:\\WINDOWS\\Fonts\\Geometr212 BkCn BT Heavy.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Geometr415 Blk BT",
+    "aliases": "Geometr415 Blk BT / Geometr415 Blk BT Black",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Geometr415 Blk BT Black.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Geometr706 BlkCn BT",
+    "aliases": "Geometr706 BlkCn BT / Geometr706 BlkCn BT Black",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Geometr706 BlkCn BT Black.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Georgia",
+    "aliases": "Georgia / Georgia Bold / Georgia Italic / Georgia Bold Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\georgia.ttf",
+      "C:\\WINDOWS\\Fonts\\georgiab.ttf",
+      "C:\\WINDOWS\\Fonts\\georgiai.ttf",
+      "C:\\WINDOWS\\Fonts\\georgiaz.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "GeoSlab703 Md BT",
+    "aliases": "GeoSlab703 Md BT / GeoSlab703 Md BT Bold Italic / GeoSlab703 Md BT Bold / GeoSlab703 Md BT Medium Italic / GeoSlab703 Md BT Medium",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\GeoSlab703 Md BT Bold Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\GeoSlab703 Md BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\GeoSlab703 Md BT Medium Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\GeoSlab703 Md BT Medium.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "GeoSlab703 MdCn BT",
+    "aliases": "GeoSlab703 MdCn BT / GeoSlab703 MdCn BT Bold / GeoSlab703 MdCn BT Medium",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\GeoSlab703 MdCn BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\GeoSlab703 MdCn BT Medium.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Century Gothic",
+    "aliases": "Century Gothic / Century Gothic Bold / Century Gothic Bold Italic / Century Gothic Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\GOTHIC.TTF",
+      "C:\\WINDOWS\\Fonts\\GOTHICB.TTF",
+      "C:\\WINDOWS\\Fonts\\GOTHICBI.TTF",
+      "C:\\WINDOWS\\Fonts\\GOTHICI.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Microsoft Himalaya",
+    "aliases": "Microsoft Himalaya",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\himalaya.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "HP Simplified",
+    "aliases": "HP Simplified / HP Simplified Bold / HP Simplified Bold Italic / HP Simplified Italic / HP Simplified Light / HP Simplified Light Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\HPSimplified_Bd.ttf",
+      "C:\\WINDOWS\\Fonts\\HPSimplified_BdIt.ttf",
+      "C:\\WINDOWS\\Fonts\\HPSimplified_It.ttf",
+      "C:\\WINDOWS\\Fonts\\HPSimplified_Lt.ttf",
+      "C:\\WINDOWS\\Fonts\\HPSimplified_LtIt.ttf",
+      "C:\\WINDOWS\\Fonts\\HPSimplified_Rg.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Humanst521 BT",
+    "aliases": "Humanst521 BT / Humanst521 BT Bold Italic / Humanst521 BT Bold / Humanst521 BT Italic / Humanst521 BT Roman",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Humanst521 BT Bold Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Humanst521 BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\Humanst521 BT Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Humanst521 BT Roman.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Humanst521 Lt BT",
+    "aliases": "Humanst521 Lt BT / Humanst521 Lt BT Light Italic / Humanst521 Lt BT Light",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Humanst521 Lt BT Light Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Humanst521 Lt BT Light.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Humnst777 Blk BT",
+    "aliases": "Humnst777 Blk BT / Humnst777 Blk BT Black Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Humnst777 Blk BT Black Italic.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Humnst777 BlkCn BT",
+    "aliases": "Humnst777 BlkCn BT / Humnst777 BlkCn BT Black",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Humnst777 BlkCn BT Black.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Humnst777 BT",
+    "aliases": "Humnst777 BT / Humnst777 BT Roman",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Humnst777 BT Roman.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Humnst777 Cn BT",
+    "aliases": "Humnst777 Cn BT / Humnst777 Cn BT Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Humnst777 Cn BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\Humnst777 Cn BT.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Humnst777 Lt BT",
+    "aliases": "Humnst777 Lt BT / Humnst777 Lt BT Light",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Humnst777 Lt BT Light.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Impact",
+    "aliases": "Impact",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\impact.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Ink Free",
+    "aliases": "Ink Free",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Inkfree.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Kristen ITC",
+    "aliases": "Kristen ITC",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\ITCKRIST.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Javanese Text",
+    "aliases": "Javanese Text",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\javatext.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Juice ITC",
+    "aliases": "Juice ITC",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\JUICE___.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Kaufmann BT",
+    "aliases": "Kaufmann BT",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Kaufmann BT.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Leelawadee UI",
+    "aliases": "Leelawadee UI / Leelawadee UI Bold / Leelawadee UI Semilight",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\LeelaUIb.ttf",
+      "C:\\WINDOWS\\Fonts\\LeelawUI.ttf",
+      "C:\\WINDOWS\\Fonts\\LeelUIsl.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Lucida Handwriting",
+    "aliases": "Lucida Handwriting / Lucida Handwriting Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\LHANDW.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Lucida Console",
+    "aliases": "Lucida Console",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\lucon.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Lucida Sans Unicode",
+    "aliases": "Lucida Sans Unicode",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\l_10646.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Malgun Gothic",
+    "aliases": "Malgun Gothic / Malgun Gothic Bold / Malgun Gothic Semilight",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\malgun.ttf",
+      "C:\\WINDOWS\\Fonts\\malgunbd.ttf",
+      "C:\\WINDOWS\\Fonts\\malgunsl.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Marlett",
+    "aliases": "Marlett",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\marlett.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Microsoft Sans Serif",
+    "aliases": "Microsoft Sans Serif",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\micross.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "細明體-ExtB",
+    "aliases": "MingLiU-ExtB",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\mingliub.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "新細明體-ExtB",
+    "aliases": "PMingLiU-ExtB",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\mingliub.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "細明體_HKSCS-ExtB",
+    "aliases": "MingLiU_HKSCS-ExtB",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\mingliub.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "細明體_MSCS-ExtB",
+    "aliases": "MingLiU_MSCS-ExtB",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\mingliub.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Mistral",
+    "aliases": "Mistral",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\MISTRAL.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Myanmar Text",
+    "aliases": "Myanmar Text / Myanmar Text Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\mmrtext.ttf",
+      "C:\\WINDOWS\\Fonts\\mmrtextb.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Mongolian Baiti",
+    "aliases": "Mongolian Baiti",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\monbaiti.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "MS Gothic",
+    "aliases": "MS Gothic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\msgothic.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "MS UI Gothic",
+    "aliases": "MS UI Gothic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\msgothic.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "MS PGothic",
+    "aliases": "MS PGothic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\msgothic.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "微軟正黑體",
+    "aliases": "Microsoft JhengHei / Microsoft JhengHei Bold / Microsoft JhengHei Light",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\msjh.ttc",
+      "C:\\WINDOWS\\Fonts\\msjhbd.ttc",
+      "C:\\WINDOWS\\Fonts\\msjhl.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Microsoft JhengHei UI",
+    "aliases": "Microsoft JhengHei UI / Microsoft JhengHei UI Bold / Microsoft JhengHei UI Light",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\msjh.ttc",
+      "C:\\WINDOWS\\Fonts\\msjhbd.ttc",
+      "C:\\WINDOWS\\Fonts\\msjhl.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "微软雅黑",
+    "aliases": "Microsoft YaHei / Microsoft YaHei Bold / Microsoft YaHei Light",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\msyh.ttc",
+      "C:\\WINDOWS\\Fonts\\msyhbd.ttc",
+      "C:\\WINDOWS\\Fonts\\msyhl.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Microsoft YaHei UI",
+    "aliases": "Microsoft YaHei UI / Microsoft YaHei UI Bold / Microsoft YaHei UI Light",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\msyh.ttc",
+      "C:\\WINDOWS\\Fonts\\msyhbd.ttc",
+      "C:\\WINDOWS\\Fonts\\msyhl.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Microsoft Yi Baiti",
+    "aliases": "Microsoft Yi Baiti",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\msyi.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Monotype Corsiva",
+    "aliases": "Monotype Corsiva",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\MTCORSVA.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "MT Extra",
+    "aliases": "MT Extra",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\MTEXTRA.TTF",
+      "C:\\ProgramData\\Kingsoft\\office6\\mtfont\\mtextra.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "MV Boli",
+    "aliases": "MV Boli",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\mvboli.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "News701 BT",
+    "aliases": "News701 BT / News701 BT Bold / News701 BT Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\News701 BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\News701 BT Italic.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "News706 BT",
+    "aliases": "News706 BT / News706 BT Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\News706 BT Bold.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "NewsGoth BT",
+    "aliases": "NewsGoth BT / NewsGoth BT Bold Italic / NewsGoth BT Bold / NewsGoth BT Italic / NewsGoth BT Roman",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\NewsGoth BT Bold Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\NewsGoth BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\NewsGoth BT Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\NewsGoth BT Roman.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "NewsGoth Lt BT",
+    "aliases": "NewsGoth Lt BT / NewsGoth Lt BT Light",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\NewsGoth Lt BT Light.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Nirmala UI",
+    "aliases": "Nirmala UI / Nirmala UI Bold / Nirmala UI Semilight",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Nirmala.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Nirmala Text",
+    "aliases": "Nirmala Text / Nirmala Text Bold / Nirmala Text Semilight",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Nirmala.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Noto Sans",
+    "aliases": "Noto Sans / Noto Sans Italic / Noto Sans Regular",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\NotoSans-Italic-VariableFont_wdth,wght.ttf",
+      "C:\\WINDOWS\\Fonts\\NotoSans-VariableFont_wdth,wght.ttf"
+    ],
+    "category": "免费商用（OFL 1.1）",
+    "basis": "本机字体内嵌 SIL OFL 1.1 许可（seed 生成）。",
+    "source": "字体文件内嵌许可",
+    "restriction": "商业作品可使用；字体文件修改和再分发须遵 OFL。",
+    "registered": true
+  },
+  {
+    "family": "Noto Sans Arabic",
+    "aliases": "Noto Sans Arabic / Noto Sans Arabic Regular",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\NotoSansArabic-VariableFont_wdth,wght.ttf"
+    ],
+    "category": "免费商用（OFL 1.1）",
+    "basis": "本机字体内嵌 SIL OFL 1.1 许可（seed 生成）。",
+    "source": "字体文件内嵌许可",
+    "restriction": "商业作品可使用；字体文件修改和再分发须遵 OFL。",
+    "registered": true
+  },
+  {
+    "family": "Noto Sans Hebrew",
+    "aliases": "Noto Sans Hebrew / Noto Sans Hebrew Regular",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\NotoSansHebrew-VariableFont_wdth,wght.ttf"
+    ],
+    "category": "免费商用（OFL 1.1）",
+    "basis": "本机字体内嵌 SIL OFL 1.1 许可（seed 生成）。",
+    "source": "字体文件内嵌许可",
+    "restriction": "商业作品可使用；字体文件修改和再分发须遵 OFL。",
+    "registered": true
+  },
+  {
+    "family": "Noto Sans JP",
+    "aliases": "Noto Sans JP Thin",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\NotoSansJP-VariableFont_wght.ttf"
+    ],
+    "category": "免费商用（OFL 1.1）",
+    "basis": "本机字体内嵌 SIL OFL 1.1 许可（seed 生成）。",
+    "source": "字体文件内嵌许可",
+    "restriction": "商业作品可使用；字体文件修改和再分发须遵 OFL。",
+    "registered": true
+  },
+  {
+    "family": "Noto Sans KR",
+    "aliases": "Noto Sans KR Thin",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\NotoSansKR-VariableFont_wght.ttf"
+    ],
+    "category": "免费商用（OFL 1.1）",
+    "basis": "本机字体内嵌 SIL OFL 1.1 许可（seed 生成）。",
+    "source": "字体文件内嵌许可",
+    "restriction": "商业作品可使用；字体文件修改和再分发须遵 OFL。",
+    "registered": true
+  },
+  {
+    "family": "Noto Sans SC",
+    "aliases": "Noto Sans SC Thin / Noto Sans SC",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\NotoSansSC-VariableFont_wght.ttf",
+      "C:\\WINDOWS\\Fonts\\NotoSansSC-VF.ttf"
+    ],
+    "category": "免费商用（OFL 1.1）",
+    "basis": "本机字体内嵌 SIL OFL 1.1 许可（seed 生成）。",
+    "source": "字体文件内嵌许可",
+    "restriction": "商业作品可使用；字体文件修改和再分发须遵 OFL。",
+    "registered": true
+  },
+  {
+    "family": "Noto Sans TC",
+    "aliases": "Noto Sans TC Thin",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\NotoSansTC-VariableFont_wght.ttf"
+    ],
+    "category": "免费商用（OFL 1.1）",
+    "basis": "本机字体内嵌 SIL OFL 1.1 许可（seed 生成）。",
+    "source": "字体文件内嵌许可",
+    "restriction": "商业作品可使用；字体文件修改和再分发须遵 OFL。",
+    "registered": true
+  },
+  {
+    "family": "Noto Serif SC",
+    "aliases": "Noto Serif SC",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\NotoSerifSC-VF.ttf"
+    ],
+    "category": "免费商用（OFL 1.1）",
+    "basis": "本机字体内嵌 SIL OFL 1.1 许可（seed 生成）。",
+    "source": "字体文件内嵌许可",
+    "restriction": "商业作品可使用；字体文件修改和再分发须遵 OFL。",
+    "registered": true
+  },
+  {
+    "family": "Microsoft New Tai Lue",
+    "aliases": "Microsoft New Tai Lue / Microsoft New Tai Lue Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\ntailu.ttf",
+      "C:\\WINDOWS\\Fonts\\ntailub.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "OCR-A BT",
+    "aliases": "OCR-A BT",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\OCR-A BT.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "OCR-B 10 BT",
+    "aliases": "OCR-B 10 BT",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\OCR-B 10 BT.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Palatino Linotype",
+    "aliases": "Palatino Linotype / Palatino Linotype Bold / Palatino Linotype Bold Italic / Palatino Linotype Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\pala.ttf",
+      "C:\\WINDOWS\\Fonts\\palab.ttf",
+      "C:\\WINDOWS\\Fonts\\palabi.ttf",
+      "C:\\WINDOWS\\Fonts\\palai.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Papyrus",
+    "aliases": "Papyrus",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\PAPYRUS.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Microsoft PhagsPa",
+    "aliases": "Microsoft PhagsPa / Microsoft PhagsPa Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\phagspa.ttf",
+      "C:\\WINDOWS\\Fonts\\phagspab.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Pristina",
+    "aliases": "Pristina",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\PRISTINA.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "MS Reference Sans Serif",
+    "aliases": "MS Reference Sans Serif",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\REFSAN.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "MS Reference Specialty",
+    "aliases": "MS Reference Specialty",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\REFSPCL.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Rubik",
+    "aliases": "Rubik Light",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Rubik.ttf"
+    ],
+    "category": "免费商用（OFL 1.1）",
+    "basis": "本机字体内嵌 SIL OFL 1.1 许可（seed 生成）。",
+    "source": "字体文件内嵌许可",
+    "restriction": "商业作品可使用；字体文件修改和再分发须遵 OFL。",
+    "registered": true
+  },
+  {
+    "family": "Sans Serif Collection",
+    "aliases": "Sans Serif Collection",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\SansSerifCollection.ttf"
+    ],
+    "category": "免费商用（OFL 1.1）",
+    "basis": "本机字体内嵌 SIL OFL 1.1 许可（seed 生成）。",
+    "source": "字体文件内嵌许可",
+    "restriction": "商业作品可使用；字体文件修改和再分发须遵 OFL。",
+    "registered": true
+  },
+  {
+    "family": "Schadow BT",
+    "aliases": "Schadow BT / Schadow BT Bold / Schadow BT Roman",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Schadow BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\Schadow BT Roman.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Segoe MDL2 Assets",
+    "aliases": "Segoe MDL2 Assets",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\segmdl2.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Segoe Fluent Icons",
+    "aliases": "Segoe Fluent Icons",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\SegoeIcons.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Segoe Print",
+    "aliases": "Segoe Print / Segoe Print Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\segoepr.ttf",
+      "C:\\WINDOWS\\Fonts\\segoeprb.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Segoe Script",
+    "aliases": "Segoe Script / Segoe Script Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\segoesc.ttf",
+      "C:\\WINDOWS\\Fonts\\segoescb.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Segoe UI",
+    "aliases": "Segoe UI / Segoe UI Bold / Segoe UI Italic / Segoe UI Light / Segoe UI Semilight / Segoe UI Bold Italic / Segoe UI Black / Segoe UI Black Italic / Segoe UI Light Italic / Segoe UI Semibold / Segoe UI Semibold Italic / Segoe UI Semilight Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\segoeui.ttf",
+      "C:\\WINDOWS\\Fonts\\segoeuib.ttf",
+      "C:\\WINDOWS\\Fonts\\segoeuii.ttf",
+      "C:\\WINDOWS\\Fonts\\segoeuil.ttf",
+      "C:\\WINDOWS\\Fonts\\segoeuisl.ttf",
+      "C:\\WINDOWS\\Fonts\\segoeuiz.ttf",
+      "C:\\WINDOWS\\Fonts\\seguibl.ttf",
+      "C:\\WINDOWS\\Fonts\\seguibli.ttf",
+      "C:\\WINDOWS\\Fonts\\seguili.ttf",
+      "C:\\WINDOWS\\Fonts\\seguisb.ttf",
+      "C:\\WINDOWS\\Fonts\\seguisbi.ttf",
+      "C:\\WINDOWS\\Fonts\\seguisli.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Segoe UI Emoji",
+    "aliases": "Segoe UI Emoji",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\seguiemj.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Segoe UI Historic",
+    "aliases": "Segoe UI Historic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\seguihis.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Segoe UI Symbol",
+    "aliases": "Segoe UI Symbol",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\seguisym.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Segoe UI Variable",
+    "aliases": "Segoe UI Variable",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\SegUIVar.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "仿宋",
+    "aliases": "FangSong",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\simfang.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "黑体",
+    "aliases": "SimHei",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\simhei.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "楷体",
+    "aliases": "KaiTi",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\simkai.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "隶书",
+    "aliases": "LiSu",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\SIMLI.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "宋体",
+    "aliases": "SimSun",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\simsun.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "新宋体",
+    "aliases": "NSimSun",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\simsun.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "SimSun-ExtB",
+    "aliases": "SimSun-ExtB",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\simsunb.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "SimSun-ExtG",
+    "aliases": "SimSun-ExtG",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\SimsunExtG.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "幼圆",
+    "aliases": "YouYuan",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\SIMYOU.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Sitka",
+    "aliases": "Sitka Text / Sitka Text Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\SitkaVF-Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\SitkaVF.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Square721 BT",
+    "aliases": "Square721 BT / Square721 BT Bold / Square721 BT Roman",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Square721 BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\Square721 BT Roman.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Square721 Cn BT",
+    "aliases": "Square721 Cn BT / Square721 Cn BT Bold / Square721 Cn BT Roman",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Square721 Cn BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\Square721 Cn BT Roman.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "华文彩云",
+    "aliases": "STCaiyun",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\STCAIYUN.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "华文仿宋",
+    "aliases": "STFangsong",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\STFANGSO.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "华文琥珀",
+    "aliases": "STHupo",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\STHUPO.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "华文楷体",
+    "aliases": "STKaiti",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\STKAITI.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "华文隶书",
+    "aliases": "STLiti",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\STLITI.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "华文宋体",
+    "aliases": "STSong",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\STSONG.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "华文细黑",
+    "aliases": "STXihei",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\STXIHEI.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "华文行楷",
+    "aliases": "STXingkai",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\STXINGKA.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "华文新魏",
+    "aliases": "STXinwei",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\STXINWEI.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "华文中宋",
+    "aliases": "STZhongsong",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\STZHONGS.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Swis721 Blk BT",
+    "aliases": "Swis721 Blk BT / Swis721 Blk BT Black",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Swis721 Blk BT Black.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Swis721 BlkCn BT",
+    "aliases": "Swis721 BlkCn BT / Swis721 BlkCn BT Black",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Swis721 BlkCn BT Black.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Swis721 BT",
+    "aliases": "Swis721 BT / Swis721 BT Bold Italic / Swis721 BT Bold / Swis721 BT Italic / Swis721 BT Roman",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Swis721 BT Bold Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Swis721 BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\Swis721 BT Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Swis721 BT Roman.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Swis721 Cn BT",
+    "aliases": "Swis721 Cn BT / Swis721 Cn BT Bold Italic / Swis721 Cn BT Bold / Swis721 Cn BT Italic / Swis721 Cn BT Roman",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Swis721 Cn BT Bold Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Swis721 Cn BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\Swis721 Cn BT Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Swis721 Cn BT Roman.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Swis721 Hv BT",
+    "aliases": "Swis721 Hv BT / Swis721 Hv BT Heavy",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Swis721 Hv BT Heavy.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Swis721 Lt BT",
+    "aliases": "Swis721 Lt BT / Swis721 Lt BT Light Italic / Swis721 Lt BT Light",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Swis721 Lt BT Light Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Swis721 Lt BT Light.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Swis721 LtEx BT",
+    "aliases": "Swis721 LtEx BT / Swis721 LtEx BT Light",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Swis721 LtEx BT Light.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Swis721 WGL4 BT",
+    "aliases": "Swis721 WGL4 BT / Swis721 WGL4 BT Bold Italic / Swis721 WGL4 BT Bold / Swis721 WGL4 BT Italic / Swis721 WGL4 BT Roman",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\Swis721 WGL4 BT Bold Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Swis721 WGL4 BT Bold.ttf",
+      "C:\\WINDOWS\\Fonts\\Swis721 WGL4 BT Italic.ttf",
+      "C:\\WINDOWS\\Fonts\\Swis721 WGL4 BT Roman.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Sylfaen",
+    "aliases": "Sylfaen",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\sylfaen.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Symbol",
+    "aliases": "Symbol",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\symbol.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Tahoma",
+    "aliases": "Tahoma / Tahoma Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\tahoma.ttf",
+      "C:\\WINDOWS\\Fonts\\tahomabd.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Microsoft Tai Le",
+    "aliases": "Microsoft Tai Le / Microsoft Tai Le Bold",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\taile.ttf",
+      "C:\\WINDOWS\\Fonts\\taileb.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Tempus Sans ITC",
+    "aliases": "Tempus Sans ITC",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\TEMPSITC.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Times New Roman",
+    "aliases": "Times New Roman / Times New Roman Bold / Times New Roman Bold Italic / Times New Roman Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\times.ttf",
+      "C:\\WINDOWS\\Fonts\\timesbd.ttf",
+      "C:\\WINDOWS\\Fonts\\timesbi.ttf",
+      "C:\\WINDOWS\\Fonts\\timesi.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Trebuchet MS",
+    "aliases": "Trebuchet MS / Trebuchet MS Bold / Trebuchet MS Bold Italic / Trebuchet MS Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\trebuc.ttf",
+      "C:\\WINDOWS\\Fonts\\trebucbd.ttf",
+      "C:\\WINDOWS\\Fonts\\trebucbi.ttf",
+      "C:\\WINDOWS\\Fonts\\trebucit.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "TypoUpright BT",
+    "aliases": "TypoUpright BT",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\TypoUpright BT.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Verdana",
+    "aliases": "Verdana / Verdana Bold / Verdana Italic / Verdana Bold Italic",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\verdana.ttf",
+      "C:\\WINDOWS\\Fonts\\verdanab.ttf",
+      "C:\\WINDOWS\\Fonts\\verdanai.ttf",
+      "C:\\WINDOWS\\Fonts\\verdanaz.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Webdings",
+    "aliases": "Webdings",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\webdings.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Wingdings",
+    "aliases": "Wingdings",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\wingding.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Wingdings 2",
+    "aliases": "Wingdings 2",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\WINGDNG2.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Wingdings 3",
+    "aliases": "Wingdings 3",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\WINGDNG3.TTF"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Yu Gothic",
+    "aliases": "Yu Gothic / Yu Gothic Bold / Yu Gothic Light / Yu Gothic Medium / Yu Gothic Regular",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\YuGothB.ttc",
+      "C:\\WINDOWS\\Fonts\\YuGothL.ttc",
+      "C:\\WINDOWS\\Fonts\\YuGothM.ttc",
+      "C:\\WINDOWS\\Fonts\\YuGothR.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Yu Gothic UI",
+    "aliases": "Yu Gothic UI / Yu Gothic UI Bold / Yu Gothic UI Semibold / Yu Gothic UI Light / Yu Gothic UI Regular / Yu Gothic UI Semilight",
+    "paths": [
+      "C:\\WINDOWS\\Fonts\\YuGothB.ttc",
+      "C:\\WINDOWS\\Fonts\\YuGothL.ttc",
+      "C:\\WINDOWS\\Fonts\\YuGothM.ttc",
+      "C:\\WINDOWS\\Fonts\\YuGothR.ttc"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "方正楷体简体",
+    "aliases": "FZKai-Z03S",
+    "paths": [
+      "C:\\Users\\GM\\AppData\\Local\\Microsoft\\Windows\\Fonts\\FZKTJW--GB1-0.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "汉仪旗黑",
+    "aliases": "HYQiHei-60S / HYQiHei-60S Regular",
+    "paths": [
+      "C:\\Users\\GM\\AppData\\Local\\Microsoft\\Windows\\Fonts\\HYQiHei-60S.otf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Source Han Sans SC Regular",
+    "aliases": "Source Han Sans SC Regular",
+    "paths": [
+      "C:\\Users\\GM\\AppData\\Local\\Microsoft\\Windows\\Fonts\\Source Han Sans SC Regular.otf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "思源黑体",
+    "aliases": "Source Han Sans SC / Source Han Sans SC Bold / Source Han Sans SC Heavy / Source Han Sans SC Normal",
+    "paths": [
+      "C:\\Users\\GM\\AppData\\Local\\Microsoft\\Windows\\Fonts\\SourceHanSansSC-Bold.otf",
+      "C:\\Users\\GM\\AppData\\Local\\Microsoft\\Windows\\Fonts\\SourceHanSansSC-Heavy.otf",
+      "C:\\Users\\GM\\AppData\\Local\\Microsoft\\Windows\\Fonts\\SourceHanSansSC-Normal-2.otf"
+    ],
+    "category": "免费商用（OFL 1.1）",
+    "basis": "本机字体内嵌 SIL OFL 1.1 许可（seed 生成）。",
+    "source": "字体文件内嵌许可",
+    "restriction": "商业作品可使用；字体文件修改和再分发须遵 OFL。",
+    "registered": true
+  },
+  {
+    "family": "华康俪金黑W8(P)",
+    "aliases": "DFPLiJinHeiW8-GB",
+    "paths": [
+      "C:\\Users\\GM\\AppData\\Local\\Microsoft\\Windows\\Fonts\\华康俪金黑W8.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "Kingsoft UE",
+    "aliases": "Kingsoft UE",
+    "paths": [
+      "C:\\ProgramData\\Kingsoft\\office6\\KingsoftUE\\KingsoftUE.ttf"
+    ],
+    "category": "免费商用（OFL 1.1）",
+    "basis": "本机字体内嵌 SIL OFL 1.1 许可（seed 生成）。",
+    "source": "字体文件内嵌许可",
+    "restriction": "商业作品可使用；字体文件修改和再分发须遵 OFL。",
+    "registered": true
+  },
+  {
+    "family": "WPS灵秀黑",
+    "aliases": "WPSLingXiuHei",
+    "paths": [
+      "C:\\ProgramData\\Kingsoft\\office6\\lingxiu\\WPSLingXiuHei.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  },
+  {
+    "family": "DejaVu Math TeX Gyre",
+    "aliases": "DejaVu Math TeX Gyre / DejaVuMathTeXGyre-Regular",
+    "paths": [
+      "C:\\ProgramData\\Kingsoft\\office6\\omath\\DejaVuMathTeXGyre.ttf"
+    ],
+    "category": "待核实",
+    "basis": "从本机字体目录/注册表扫描；尚未核实商用许可。",
+    "source": "本机已安装字体",
+    "restriction": "已安装不等于免费商用，可在详情补充许可证。",
+    "registered": true
+  }
+]

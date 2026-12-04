@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' qyfont: qyfont-market: data: http://qyfont.localhost http://qyfont-market.localhost; img-src 'self' data: asset: http://asset.localhost; connect-src 'self' ipc: http://ipc.localhost qyfont: http://qyfont.localhost http://qyfont-market.localhost; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+ <title>QY Font · 我的本地字体库</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+ <aside class="sidebar">
+  <div class="sidebar-scroll">
+   <div class="brand" id="appBrand"><img class="brand-user-logo" src="branding/user-logo.png" alt="QY Font 标识" width="52" height="52"><div><strong>QY Font</strong><small>我的本地字体库</small></div></div>
+   <nav id="libraryNav" aria-label="字体库"></nav>
+   <div class="side-heading">授权标签</div><nav id="licenseNav" aria-label="授权分类"></nav>
+   <div class="side-heading collection-heading"><span>我的分类</span><button class="icon-button small" id="newCollection" aria-label="新建分类" title="新建分类">＋</button></div>
+   <nav id="collectionNav" aria-label="自建分类"></nav>
+   <button class="new-collection" id="newCollectionBottom">＋ 建立字体分类</button>
+  </div>
+  <div class="sidebar-bottom"><span class="status-dot"></span><span title="字体库、收藏和授权资料只保存在这台电脑，不会上传或云同步。">只在这台电脑上</span><button class="icon-button" id="settings" title="数据与设置" aria-label="数据与设置"></button></div>
+ </aside>
+ <main class="workspace">
+  <header class="page-header"><div><div class="eyebrow">个人字体管理</div><h1 id="pageTitle">全部字体</h1><p id="pageSubtitle">正在打开本地字体库…</p></div><div class="header-actions"><button class="button subtle" id="edgeCollapse" title="收缩到屏幕侧边，悬停标签展开">贴边收起</button><button class="button subtle" id="refreshFonts"></button><button class="button" id="moreActions"></button><button class="button primary" id="importFonts"></button></div></header>
+  <section id="photoshopBar" class="photoshop-bar" aria-label="Adobe换字联动">
+   <div class="adobe-app-switch" role="group" aria-label="换字目标应用"><button type="button" data-adobe-app="photoshop" aria-pressed="true"><span>Ps</span>Photoshop</button><button type="button" data-adobe-app="illustrator" aria-pressed="false"><span>Ai</span>Illustrator</button></div>
+   <div class="photoshop-target"><strong id="adobeLinkTitle">Photoshop 联动 <span id="psVersion"></span></strong><span id="psTarget">正在检测本机 Photoshop…</span></div>
+   <div class="photoshop-actions"><label id="adobeClickLabel" title="开启后点击卡片，更换当前目标的整个文字对象字体"><input id="psClickMode" type="checkbox">点击卡片即换字</label><label><input id="psReturnFocus" type="checkbox" checked><span id="adobeReturnLabel">换字后返回PS</span></label><button id="psRefresh" class="button" type="button">检测连接</button><button id="psLaunch" class="button primary" type="button" hidden>打开PS</button></div>
+  </section>
+  <section id="marketPanel" aria-label="字体市场" hidden></section>
+  <section id="watchPanel" aria-label="监听文件夹" hidden></section>
+  <section class="tools" aria-label="字体筛选与预览">
+   <div class="filter-row"><label class="search-box"><span id="searchIcon"></span><input id="search" type="search" placeholder="搜索字体名称、标签或备注" aria-label="搜索字体"><kbd>Ctrl K</kbd></label><select id="shapeFilter" aria-label="字体风格"><option value="">所有风格</option><option>黑体 / 无衬线</option><option>宋体 / 衬线</option><option>手写 / 书法</option><option>等宽</option><option>符号 / 图标</option><option>未分类</option></select><select id="languageFilter" aria-label="字体语言"><option value="">所有语言</option><option value="chinese">中文与东亚文字</option><option value="latin">西文字体</option></select><div class="view-switch" role="group" aria-label="视图"><button class="icon-button active" id="gridView" title="网格视图" aria-label="网格视图"></button><button class="icon-button" id="listView" title="列表视图" aria-label="列表视图"></button></div></div>
+   <div class="preview-row"><div class="preview-input"><label for="previewText">预览文字</label><input id="previewText" maxlength="180" value="滚滚长江东逝水 2026forever love" aria-label="预览文字"></div><div class="size-control"><label for="fontSize"><span id="fontSizeLabel">42</span> <small>px</small></label><input id="fontSize" type="range" min="20" max="84" value="42" aria-label="预览字号"></div><div class="paper-switch" role="group" aria-label="预览背景"><button id="lightPaper" class="paper light active" title="浅色预览" aria-label="浅色预览">A</button><button id="darkPaper" class="paper dark" title="深色预览" aria-label="深色预览">A</button></div><div class="color-control"><label for="previewColor">字体颜色</label><input id="previewColor" type="color" value="#1f2d3d" aria-label="选择字体颜色"><input id="previewColorText" type="text" value="#1F2D3D" maxlength="24" spellcheck="false" aria-label="输入 HEX 或 RGB 颜色"></div></div>
+   <div class="taxonomy-row"><span class="taxonomy-label">快速分类</span><nav id="typeChips" aria-label="字体快速分类"></nav><button id="taxonomyHelp" class="text-button taxonomy-help" type="button">分类说明</button></div>
+   <div class="glyph-controls"><label><input id="coverageOnly" type="checkbox">仅显示完整支持样字的字体</label><span id="glyphFilterStatus" role="status">缺字会标出；按当前显示字重核对</span></div>
+  </section>
+  <section id="comparePanel" aria-label="字体对比台" hidden></section>
+  <div class="results-toolbar"><div><button id="selectionMode" class="text-button">批量选择</button><span class="divider"></span><span id="resultCount">正在读取…</span><button id="clearFilters" class="text-button muted" hidden>清除筛选</button></div><div><span class="hint" id="selectionHint">选择一款字体，查看字重与授权</span><select id="sortBy" aria-label="排序"><option value="recommended">常用字体优先</option><option value="name">名称 A—Z</option><option value="recent">最近导入</option></select></div></div>
+  <div class="content-area"><section id="fontGrid" class="font-grid" aria-label="字体列表"></section><aside id="detailPanel" class="detail-panel" aria-label="字体详情" hidden></aside></div>
+  <div id="pagination" class="pagination"></div>
+  <div id="batchBar" class="batch-bar" hidden></div>
+  <div id="compareTray" class="compare-tray" aria-label="字体对比候选" hidden></div>
+  <div id="progress" class="progress-bar" hidden><span id="progressText"></span><progress id="progressValue"></progress></div>
+ </main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="modal"><form method="dialog" id="modalForm"><div id="modalContent"></div></form></dialog>
+<dialog id="closeWindowDialog" class="close-window-dialog" aria-labelledby="closeWindowTitle" aria-describedby="closeWindowDescription">
+ <button class="icon-button close-window-cancel" aria-label="取消关闭" data-close-action="cancel" type="button">×</button>
+ <div class="close-window-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M3 9h18M8 15h8"/></svg></div>
+ <h2 id="closeWindowTitle">暂时收起，还是结束使用？</h2>
+ <p id="closeWindowDescription">最小化后，QY Font会继续在后台收录字体。<br>退出会停止监听，下次打开即可继续整理。</p>
+ <div class="close-window-actions"><button class="button primary" type="button" data-close-action="minimize" autofocus>最小化</button><button class="button" type="button" data-close-action="quit">退出QY Font</button></div>
+ <button class="text-button close-window-stay" data-close-action="cancel" type="button">继续使用</button>
+</dialog>
+<div id="dropOverlay" hidden><div><strong>放开以导入字体</strong><p>TTF · OTF · TTC · OTC · WOFF · WOFF2</p></div></div>
+<script src="fontdesk-shim.js"></script><script src="close-window.js"></script><script src="taxonomy.js"></script><script src="font-tools-data.js"></script><script src="favorites.js"></script><script src="adobe-link.js"></script><script src="font-workbench.js"></script><script src="renderer.js"></script>
+</body></html>

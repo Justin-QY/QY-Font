@@ -1,104 +1,83 @@
-# QY Font · 源码工程（还原版）
+# QY Font · 本地字体管理器
 
-> 品牌已改为 **QY Font**：包名 `qy-font`、产品名 `QY Font`、exe `QYFont-1.7.0-Windows-x64.exe`、窗口标题「QY Font · 我的本地字体库」、数据目录默认 `%LOCALAPPDATA%\QYFont`、自定义协议 `qyfont://`。
->
-> 由官方发布包 `字匣-分享版-1.7.0-Windows-x64`（Electron 便携版）**逆向还原**为可维护、可打包的源码工程。
-> 原发布包是"能运行的应用"，但**不是开发工程**（缺 `scripts`、依赖清单、打包配置等）；本工程已把这些补齐。
+QY Font 是一个 Windows 本地字体管理工具：扫描并整理本机已安装字体，管理收藏、分类、授权与缺字检查，支持文件夹自动收录、字体市场，以及与 Photoshop / Illustrator 的文字图层联动换字。
 
-## 这是什么 / 不是什么
+当前版本为 **Tauri 2 + WebView2** 实现，旧的 Electron/Node.js 版本已移除。
 
-- ✅ 完整应用源码：`app/` 下主进程（`main.cjs`/`library.cjs`/`font-scan*.cjs`/`photoshop.cjs`/`dock.cjs`…）、渲染层（`app/ui/*`）、字体解析依赖（`node_modules/fontkit` 等）。
-- ✅ 在还原版基础上新增：**字体市场**（`app/market.cjs`、`app/market-catalog.cjs`、`app/market/*.json`、`app/font-install.ps1`）与**授权自动复核**（`app/license-inference.cjs`）。市场内置约 1,970 款开源字体（精选 13、霞鹜 18、Google Fonts 全量目录约 1,940），支持搜索、来源/语言/分类筛选和“更新目录”。因此 `app/` 已不再与官方发布包逐字节一致；新增功能只使用 Google Fonts / 霞鹜官方 GitHub 源、Fontsource 公共元数据、本地校验与用户级安装。
-- ✅ 补齐的工程化：`package.json`（脚本/依赖/打包配置）、`build/icon.ico`、`.gitignore`、`docs/`、`seed/`（演示资料库）、`tools/gen-seed.mjs`。
-- ⚠️ 不含：作者私有 git 历史、代码签名证书、原始开发版「私人演示库」（`seed` 原本被官方分享版刻意剔除；本工程用脚本在**你这台机器**上重建了一份）。
+## 功能
 
-## 环境要求
+- **字体库**：扫描系统字体、当前用户字体和注册表登记的字体路径，直接引用原文件，不复制、不重装。
+- **整理**：收藏、搜索、分类、标签、字体类型/语言筛选、字体对比台。
+- **授权管理**：按字体名称、文件路径和内嵌许可声明自动推断授权标签，也可手动补充授权书/许可证附件。
+- **缺字检查**：按当前字体文件与字重核对样字，标出缺字。
+- **监听文件夹**：自动收录指定目录及子目录中的新字体；设置会持久化，重启后恢复。
+- **字体市场**：内置精选字体、霞鹜开源字库和 Google Fonts 目录，支持搜索、筛选、下载并用户级安装；「更新目录」会联网刷新 Google Fonts 目录。
+- **Adobe 联动**：检测 Photoshop / Illustrator 是否运行、显示当前文档与选中文字图层/对象，一键替换整层文字字体；可选换字后返回 PS/AI。
+- **界面**：预览文字、字号、深浅背景、字体颜色（色盘 + HEX/RGB）、贴边收起、关闭确认。
 
-- Node.js ≥ 22.12（推荐 22/24），Windows x64。
-- 运行态 Electron 版本与发布包一致：**45.3.1**（见根目录 `version`）。
+## 运行
 
-## 首次准备
+`dist\` 下是可直接运行的发布目录：
+
+- `QY Font.exe`
+- `WebView2Loader.dll`（不能删）
+- `market\`（字体市场内置目录，不能删）
+
+双击 `QY Font.exe` 即可。系统需要安装 Microsoft Edge WebView2 Runtime（Windows 10/11 通常已自带）。
+
+## 从源码构建
+
+环境：
+
+- Rust stable（Windows GNU 或 MSVC 工具链均可）
+- Windows 10/11
+- 如果使用 GNU 工具链，需要 MinGW；项目路径含空格时 `build.rs` 已做 windres workaround。
 
 ```powershell
-npm install        # 安装 electron / electron-builder（fontkit 已随工程附带）
-# 如 Electron 二进制下载慢，可先设镜像：
-# $env:ELECTRON_MIRROR="https://npmmirror.com/mirrors/electron/"
+cd qyfont-tauri
+cargo build --release
 ```
 
-## 运行（开发）
+将产物复制到发布目录：
 
 ```powershell
-npm start          # = electron .
-npm run dev        # = electron . --enable-logging
-```
-
-> 本工程 `distribution.json` 默认为 `{"mode":"share","initialLibrary":"empty","autoScanDefault":true}`，
-> 即**和官方发布包一致：首启自动扫描本机已安装字体后显示**（与你在 FontBox 里看到的 185 一致）。
-> 若想开发态直接用 `seed/` 演示库、不扫描，把 `distribution.json` 改成
-> `{"mode":"dev","initialLibrary":"seed","autoScanDefault":false}` 并先 `npm run gen:seed`。
-
-## 打 Windows 便携包
-
-```powershell
-npm run dist       # 输出到 release\ZiXia-1.7.0-Windows-x64.exe（portable）
-npm run dist:dir   # 只生成解包目录 release\win-unpacked\（调试打包用）
+mkdir dist -Force
+copy target\release\qyfont-tauri.exe "dist\QY Font.exe"
+copy target\release\build\webview2-com-sys\*\out\x64\WebView2Loader.dll dist\
+xcopy /E /I assets\market dist\market
 ```
 
 ## 目录结构
 
 ```
-字匣-源码工程/
-├─ app/                     # 应用源码（= 原 resources/app/app）
-│  ├─ main.cjs              # 主进程：窗口、IPC、协议、生命周期
-│  ├─ preload.cjs           # contextBridge 白名单
-│  ├─ library.cjs           # catalog.json 数据层（校验/原子写/备份）
-│  ├─ market.cjs            # 字体市场：目录加载/下载校验/用户级安装
-│  ├─ market-catalog.cjs    # Google Fonts 目录构建与市场条目校验
-│  ├─ font-install.ps1      # 复制到用户字体目录 + HKCU + AddFontResourceEx
-│  ├─ market/               # fonts-market.json / lxgw-fonts.json / google-fonts.json
-│  ├─ font-scan.cjs / font-scan-worker.cjs   # 系统字体扫描（worker）
-│  ├─ glyph-check.cjs / glyph-worker.cjs     # 缺字校验（worker）
-│  ├─ watched-folders.cjs   # 文件夹监听
-│  ├─ photoshop.cjs / illustrator.cjs + *.ps1 + *.jsx   # Adobe COM 桥
-│  ├─ dock.cjs / dock-preload.cjs           # 侧边吸附
-│  ├─ close-behavior.cjs
-│  └─ ui/                   # 渲染层（原生 DOM）
-│     ├─ index.html / styles.css / renderer.js
-│     ├─ taxonomy.js（字体分类）/ font-tools-data.js（缺字判定）
-│     ├─ favorites.js / adobe-link.js / font-workbench.js
-│     └─ branding/（统一 LOGO / 应用图标）
-├─ node_modules/            # fontkit 3.0.0 + 依赖（随包附带，可离线）
-├─ seed/                    # 演示资料库（gen-seed 生成）
-│  ├─ families.json（185）/ faces.json（348）/ font-metadata.json（185）
-├─ tools/gen-seed.mjs       # 用本机字体重新生成 seed
-├─ tools/build-market-catalog.cjs   # 从 Fontsource + GitHub 生成 Google Fonts 目录
-├─ tools/build-lxgw-catalog.cjs     # 从 GitHub Releases 生成霞鹜字库目录
-├─ build/icon.ico           # 打包图标
-├─ docs/                    # 使用说明 / 免费使用说明 / 第三方组件说明
-├─ distribution.json        # 构建模式开关
-└─ package.json             # 脚本 + 依赖 + electron-builder 配置
+qyfont-tauri/
+├─ src/                 # Rust 后端：命令、状态、字体库、扫描、市场、监听、Adobe 桥
+│  └─ core/             # 数据模型、字体解析、授权推断、种子库、Win32 调用
+├─ ui/                  # 前端页面、样式、脚本、图标
+├─ assets/              # Adobe 脚本、字体安装脚本、种子库、市场目录
+├─ capabilities/        # Tauri 权限配置
+├─ dist/                # 可直接运行的发布目录
+├─ tauri.conf.json
+└─ Cargo.toml
 ```
 
-## 重新生成演示库（可选）
+## 数据目录
 
-换电脑或字体变动后，重新扫描本机字体生成 seed：
+默认使用 `%LOCALAPPDATA%\QYFont`：
 
-```powershell
-npm run gen:seed
-```
+- `catalog.json`：字体资料库
+- `fonts\`：由 QY Font 保管的导入字体副本
+- `licenses\`：授权书/许可证附件
+- `market\`：市场下载缓存与刷新后的 Google Fonts 目录
 
-## 更新字体市场目录（可选）
+可通过环境变量 `QYFONT_DATA_DIR` 指定其他数据目录。
 
-```powershell
-npm run market:google   # Fontsource API + GitHub API → app/market/google-fonts.json
-npm run market:lxgw     # GitHub Releases API → app/market/lxgw-fonts.json
-```
+## 第三方组件
 
-Google Fonts 目录会固定到 GitHub 返回的提交 SHA；霞鹜目录会记录每个发布文件的 SHA-256。应用内“更新目录”也会按同样方式刷新用户目录下的缓存，不需要重新打包。
+字体市场目录与下载来源仅使用 Google Fonts、霞鹜（LXGW）官方 GitHub 源、Fontsource 公共元数据；字体安装和 Adobe 联动使用本机 PowerShell / COM，不需要管理员权限。
 
-## 已知还原边界
+## 说明
 
-- 原发布包 `resources/app/package.json` 只有 `name/productName/version/main/description`，**没有任何脚本、依赖、打包配置**——这些是本工程新增的（见 `package.json`）。
-- `resources/app` 未用 `app.asar` 打包，源码明文；本工程保持 `asar:false`，以免 worker_threads / `.ps1` / `.jsx` 读取异常。
-- 应用自身无开源许可证声明（原仓库"暂未提供开源许可"）；本工程 `license` 记为 `UNLICENSED`，仅供本地维护研究。
-- Adobe 换字依赖本机 PowerShell + COM，仅 Windows；真正换字需目标字体已被 PS/AI 识别。
+- 扫描或安装字体不等于取得商用授权，商业使用前请核实字体许可。
+- Adobe 联动目前面向 Windows 单个活动文字图层/独立文字对象，不支持局部文字选区、串接文本框或已转曲文字。
+- 仓库中不包含用户字体资料库或字体二进制文件。

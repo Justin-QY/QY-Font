@@ -1,8 +1,10 @@
-# 依赖与构建产物
+# 构建产物
 node_modules/
+qyfont-tauri/target/
+qyfont-tauri/target-*/
+qyfont-tauri/gen/
 release/
 release-*/
-dist/
 *.log
 *.tmp
 npm-debug.log*
@@ -13,7 +15,6 @@ catalog.json.bak
 catalog.json.*
 fonts/
 runtime/
-seed/
 
 # 系统垃圾
 Thumbs.db
