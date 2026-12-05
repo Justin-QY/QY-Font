@@ -3,6 +3,7 @@ node_modules/
 qyfont-tauri/target/
 qyfont-tauri/target-*/
 qyfont-tauri/gen/
+qyfont-tauri/dist/
 release/
 release-*/
 *.log
