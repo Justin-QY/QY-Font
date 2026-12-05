@@ -86,6 +86,8 @@ windres: preprocessing failed.
 
 ## 打包
 
+`dist/` 只用于本地运行和制作 Releases 压缩包，已在 `.gitignore` 中排除，不提交到仓库。
+
 ```powershell
 cargo build --release
 mkdir dist

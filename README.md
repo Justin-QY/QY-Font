@@ -15,15 +15,18 @@ QY Font 是一个 Windows 本地字体管理工具：扫描并整理本机已安
 - **Adobe 联动**：检测 Photoshop / Illustrator 是否运行、显示当前文档与选中文字图层/对象，一键替换整层文字字体；可选换字后返回 PS/AI。
 - **界面**：预览文字、字号、深浅背景、字体颜色（色盘 + HEX/RGB）、贴边收起、关闭确认。
 
-## 运行
+## 下载与运行
 
-`dist\` 下是可直接运行的发布目录：
+可执行文件只通过 GitHub Releases 分发，仓库中不保存 exe。
 
-- `QY Font.exe`
-- `WebView2Loader.dll`（不能删）
-- `market\`（字体市场内置目录，不能删）
+1. 打开 [Releases](https://github.com/Justin-QY/QY-Font/releases) 下载最新的 `QYFont-*-Windows-x64.zip`
+2. 解压后保留以下文件/文件夹，不能只复制 exe：
+   - `QY Font.exe`
+   - `WebView2Loader.dll`
+   - `market\`
+3. 双击 `QY Font.exe`
 
-双击 `QY Font.exe` 即可。系统需要安装 Microsoft Edge WebView2 Runtime（Windows 10/11 通常已自带）。
+系统需要安装 Microsoft Edge WebView2 Runtime（Windows 10/11 通常已自带）。
 
 ## 从源码构建
 
@@ -56,7 +59,7 @@ qyfont-tauri/
 ├─ ui/                  # 前端页面、样式、脚本、图标
 ├─ assets/              # Adobe 脚本、字体安装脚本、种子库、市场目录
 ├─ capabilities/        # Tauri 权限配置
-├─ dist/                # 可直接运行的发布目录
+├─ dist/                # 本地发布目录（已在 .gitignore 中排除）
 ├─ tauri.conf.json
 └─ Cargo.toml
 ```
